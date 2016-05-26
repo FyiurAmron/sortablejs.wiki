@@ -4,4 +4,4 @@ Welcome to the sortablejs wiki!
 
 [[older versions]]
 
-[[old issues/enhancement requests]]
+[[old issues & enhancement requests]]
